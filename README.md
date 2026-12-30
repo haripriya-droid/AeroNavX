@@ -55,4 +55,4 @@ Folder names `2_`, `9_`, `10_` and `11_` may differ slightly in the repo.
 - Only the circular geo-fence was tested
 
 ## Author
-Hari (GitHub: haripriya-droid)
+Haripriya (GitHub: haripriya-droid)
